@@ -1,0 +1,429 @@
+﻿kab_kota,tahun,status,destinasi,alamat,kategori_wisata,fasilitas_ibadah,fasilitas_wudhu,produk_halal,kuliner_halal,sanitasi,fasilitas_keluarga,aman_nyaman,aksesibilitas,lingkungan_muslim,halal_score
+Kabupaten Madiun,2024,Realisasi,wisata waduk bening widas,"jl.raya saradan ,desa petung kec.saradan kab.madiun",alam_air,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Madiun,2024,Realisasi,wisata watu rumpuk,dusun morosowo desa mendak kec. dagangan kab.madiun,alam,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Madiun,2024,Realisasi,wisata nongko ijo,dusun mbonrono desa kare kec.kare kab. madiun,alam,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Madiun,2025,Realisasi,wisata pasar punden sari,"dusun pelempayung,jl.golek,desa gunungsari, kec.madiun kab. madiun",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Madiun,2025,Realisasi,basecamp sekar wilis,"dusun seweru , desa kare kec.kare kab. madiun",alam,0,0,0,0,1,1,1,1,0,0.4
+Kabupaten Madiun,2026,Realisasi,wisata watu bayang,desa klangon kecamatan saradan kab. madiun,religi,0,0,0,0,1,1,1,1,0,0.5
+Kota Probolinggo,2024,Realisasi,•	kolam renang tra bayuangga,jl. hayam wuruk kel. mangunharjo kec. mayangan kota probolinggo,buatan,0,0,0,0,0,0,0,0,0,0.0
+Kota Probolinggo,2024,Realisasi,kolam renang olympic,jl. mastrip kel. kedopok kec. kedopok kota probolinggo,buatan,0,0,0,0,0,0,0,0,0,0.0
+Kota Probolinggo,2024,Realisasi,wisata kum-kum,pelabuhan perikanan pantai kel. mayangan kec. mayangan,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kota Probolinggo,2024,Realisasi,beejay bakau resort (bjbr),"pelabuhan ppp mayangan,  kel. mangunharjo, kec. mayangan",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Probolinggo,2024,Realisasi,taman wisata studi lingkungan (twsl),"jl. basuki rahmad no.62, kel. mangunharjo kec. mayangan",alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Probolinggo,2024,Realisasi,pojok literasi arkeologi sunan kali banger,"jl. cempaka no.10 b, kel. sukabumi, kec. mayangan, kota probolinggo",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Probolinggo,2024,Realisasi,alun-alun kota probolinggo,"l. kh. mansyur, sukabumi, kec. mayangan, kota probolinggo",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bondowoso,2024,Realisasi,kawah ijen,"kecamatan ijen, kabupaten bondowoso, jawa timur",budaya,0,1,1,1,0,0,1,0,1,0.35000000000000003
+Kabupaten Bondowoso,2025,Realisasi,desa wisata tirta agung & pusat kuliner alun-alun,"desa sukosari kidul, kecamatan sumberwringin, kabupaten bondowoso, jawa timur",lainnya,1,0,1,1,0,1,0,0,1,0.39999999999999997
+Kabupaten Bondowoso,2026,Realisasi,kawasan kampung kopi kluster halal ijen raung,"kawasan lereng pegunungan ijen, kabupaten bondowoso, jawa timur",alam,0,0,1,1,0,0,0,0,0,0.1
+Kabupaten Lamongan,2026,Pengembangan,makam sunan drajat,"desa drajat, kec. paciran, kab. lamongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Lamongan,2024,Realisasi,museum sunan drajat,"desa drajat, kec. paciran, kab. lamongan",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Lamongan,2024,Realisasi,wisata bahari lamongan,"jl. raya paciran, kec. paciran, kab. lamongan",alam_air,0,0,0,1,0,1,0,0,1,0.15000000000000002
+Kabupaten Lamongan,2024,Realisasi,maharani zoo & goa,"jl. raya daendels/paciran, kec. paciran, kab. lamongan",buatan,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kabupaten Lamongan,2024,Realisasi,makam sunan sendang duwur,"desa sendang duwur, kec. paciran, kab. lamongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Lamongan,2024,Realisasi,masjid sendang duwur/masjid nur rahmat,"dusun sendangduwur, desa sendangduwur, kec. paciran,",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Lamongan,2024,Realisasi,masjid namira,"jl. raya mantup km 5, desa jotosanur, kec. tikung, kab. lamongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Lamongan,2024,Realisasi,indonesian islamic art museum (iiam),"jl. raya paciran, kec. paciran, kab. lamongan",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Lamongan,2024,Realisasi,masjid agung lamongan,"jl. kyai h. hasyim ashari no. 16, kel. tumenggungan, kec. lamongan, kab. lamongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Lamongan,2026,Pengembangan,desa wisata religi balun / desa pancasila,"desa balun, kec. turi, kab. lamongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Lamongan,2024,Realisasi,makam syekh maulana ishaq & masjid al abror,"desa kemantren, kec. paciran, kab. lamongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Lamongan,2024,Realisasi,makam nyi andongsari,"dusun cancing, desa sendangrejo, kec. ngimbang, kab. lamongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Lamongan,2024,Realisasi,makam joko tingkir,"kec. maduran, kab. lamongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Surabaya,2025,Realisasi,sentra wisata kuliner (swk),51 swk yang tersebar di seluruh kota surabaya,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Surabaya,2025,Realisasi,serambi ampel,jl. jl. pegirian no.238 surabaya suryo no.15 surabaya,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Surabaya,2025,Realisasi,alun-alun surabaya,jl. gubernur suryo no.15 surabaya,alam,0,0,0,0,0,0,1,1,0,0.2
+Kota Surabaya,2025,Realisasi,kawasan ampel,jl. ampel masjid no 53 surabaya,religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Surabaya,2025,Realisasi,taman bungkul,jl. taman bungkul,religi,1,0,0,0,1,0,1,1,0,0.5499999999999999
+Kota Surabaya,2024,Realisasi,masjid al-akbar,jl. masjid al-akbar timur no 1,religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Surabaya,2024,Realisasi,taman cahaya,jl. raya babat jerawat,alam,1,0,0,0,1,0,1,1,0,0.44999999999999996
+Kota Surabaya,2025,Realisasi,taman sejarah,jl. rajawali,religi,1,0,0,0,1,1,1,1,0,0.6499999999999999
+Kota Surabaya,2026,Realisasi,taman harmonitaman harmoni,jl. keputih tegal timur ii no. 249,alam,1,0,0,0,1,0,1,0,0,0.35
+Kota Surabaya,2026,Realisasi,taman prestasi,jl. ketabang kali no. 6,alam,1,0,0,0,1,0,1,1,0,0.44999999999999996
+Kota Surabaya,2024,Realisasi,kebun bibit wonorejo,jl. kendalsari blok rk no. 70,alam_air,1,0,0,0,1,1,1,0,0,0.44999999999999996
+Kota Mojokerto,2024,Realisasi,wisata masjid agung al fattah,"jalan kh hasyim asy'ari nomor 1, kelurahan kauman, kecamatan prajurit kulon",religi,1,0,0,0,0,0,0,1,0,0.35
+Kota Mojokerto,2024,Realisasi,alun-alun wiraraja,"jl. veteran, mergelo, magersari, mojokerto, jawa timur, indonesia, 61324",lainnya,0,0,0,0,0,0,0,0,1,0.05
+Kota Mojokerto,2024,Realisasi,ppukm (pusat produk unggul kota mojokerto),lt 2 sunrise mall jl. benteng pancasila kota mojokerto,lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kota Mojokerto,2024,Realisasi,wisata masjid kurma al mubarok,"jalan riyanto, kelurahan prajurit kulon, kecamatan prajurit kulon, kota mojokerto",religi,1,0,0,0,0,0,0,1,0,0.35
+Kota Mojokerto,2024,Realisasi,wisata toleransi pralon,kelurahan prajurit kulon kota mojokerto,religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Mojokerto,2024,Realisasi,skywalk mojopahit,jl. gajah mada,lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kota Mojokerto,2024,Realisasi,taman bahari mojopahit,"kawasan jembatan rejoto, kelurahan pulorejo, kecamatan prajurit kulon, kota mojokerto, jawa timur",alam,0,0,0,0,0,0,1,0,1,0.15000000000000002
+Kota Mojokerto,2024,Realisasi,festival bakar sate,halaman parkir gor seni majapahit,budaya,0,0,0,0,0,0,1,1,0,0.2
+Kota Mojokerto,2024,Realisasi,festival 5000 layah,kota mojokerto,budaya,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2025,Realisasi,alun-alun wiraraja,"jl. veteran, mergelo, magersari, mojokerto, jawa timur, indonesia, 61324",lainnya,0,0,0,0,0,0,0,0,1,0.05
+Kota Mojokerto,2025,Realisasi,skywalk mojopahit,jl. gajah mada,lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kota Mojokerto,2025,Realisasi,taman bahari mojopahit,"kawasan jembatan rejoto, kelurahan pulorejo, kecamatan prajurit kulon, kota mojokerto, jawa timur",alam,0,0,0,0,0,0,1,0,1,0.15000000000000002
+Kota Mojokerto,2025,Realisasi,festival bakar sate,halaman parkir gor seni majapahit,budaya,0,0,0,0,0,0,1,1,0,0.2
+Kota Mojokerto,2025,Realisasi,festival 5000 layah,kota mojokerto,budaya,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2025,Realisasi,wisata masjid agung al fattah,"jalan kh hasyim asy'ari nomor 1, kelurahan kauman, kecamatan prajurit kulon",religi,1,0,0,0,0,0,0,1,0,0.35
+Kota Mojokerto,2025,Realisasi,wisata pemandian sekarsari,"jl. empunala no.15, mergelo, balongsari, kec. magersari, kota mojokerto",alam_air,0,0,0,0,0,0,0,0,1,0.05
+Kota Mojokerto,2025,Realisasi,tabligh akbar dzikir akbar & refleksi akhir tahun  gus iqdam,taman bahri mojopahit pulorejo,alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2025,Realisasi,sunrisemall tahap 2,"jl. benteng pancasila no.9, mergelo, balongsari, kec. magersari, kota mojokerto, jawa timur 61314",lainnya,1,0,1,1,0,0,0,0,0,0.25
+Kota Mojokerto,2025,Realisasi,sentra ikm batik maja bharama wastra,"jl. gunung gedangan , kec. magersari kota mojokerto",alam,0,0,1,1,0,0,0,0,0,0.1
+Kota Mojokerto,2025,Realisasi,wisata kuliner halal benteng pancasila,"sepanjang jalan benteng pancasila, mergelo kec. magersari kota mojokerto",lainnya,0,0,0,1,0,0,0,1,0,0.1
+Kota Mojokerto,2026,Realisasi,alun-alun wiraraja,"jl. veteran, mergelo, magersari, mojokerto, jawa timur, indonesia, 61324",lainnya,0,0,0,0,0,0,0,0,1,0.05
+Kota Mojokerto,2026,Realisasi,wisata masjid agung al fattah,"jalan kh hasyim asy'ari nomor 1, kelurahan kauman, kecamatan prajurit kulon",religi,1,0,0,0,0,0,0,1,0,0.35
+Kota Mojokerto,2026,Realisasi,wisata masjid kurma al mubarok (unik),"jalan riyanto, kelurahan prajurit kulon, kecamatan prajurit kulon, kota mojokerto",religi,1,0,0,0,0,0,0,1,0,0.35
+Kota Mojokerto,2026,Realisasi,pasar semeru,jl. semeru kel. wates kota mojokerto,lainnya,0,0,0,0,0,1,0,0,1,0.15000000000000002
+Kota Mojokerto,2026,Realisasi,wisata toleransi pralon,kelurahan prajurit kulon kota mojokerto,religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Mojokerto,2026,Realisasi,"lomba tari islami, hadrah dan festival bakar sate",kota mojokerto,lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kota Mojokerto,2026,Realisasi,tabligh akbar gus idam,taman bahari mojopahit pulorejo,alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2026,Realisasi,lomba patrol,kota mojokerto,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kota Mojokerto,2026,Realisasi,haul tahunan abah yat,jl. kh. wachid hasyim no.41,religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Mojokerto,2026,Realisasi,rumah makan warung sekarsari (bersertifikat halal)_wisata kuliner,jl. empunala no.41,budaya,0,0,1,1,0,1,1,0,1,0.35000000000000003
+Kota Mojokerto,2026,Realisasi,produk oleh-oleh khas onde-onde boliem  (empunala),jl. empunala no.43,budaya,0,0,0,1,0,0,1,0,1,0.15000000000000002
+Kota Mojokerto,2026,Realisasi,taman bahari mojopahit,"kawasan jembatan rejoto, kelurahan pulorejo, kecamatan prajurit kulon, kota mojokerto, jawa timur",alam,0,0,0,0,0,0,1,0,1,0.15000000000000002
+Kota Mojokerto,2026,Realisasi,shuttle wika,kota mojokerto,budaya,0,0,0,1,0,0,1,1,1,0.25
+Kota Mojokerto,2026,Realisasi,produk oleh-oleh khas arasa,jl. raya by pass no.km 50,lainnya,0,0,1,1,0,0,0,0,0,0.1
+Kota Mojokerto,2026,Realisasi,produk oleh-oleh khas catur kuti,"jl. kedung turi, mergelo, gn. gedangan,",lainnya,0,0,1,1,0,0,0,0,0,0.1
+Kota Mojokerto,2026,Realisasi,produk oleh-oleh cassava,jl. panderman raya no.10,lainnya,0,0,1,1,0,0,0,0,0,0.1
+Kota Mojokerto,2026,Realisasi,kampoeng ramadhan mojopahit,kota mojokerto,budaya,0,0,0,1,0,1,1,0,1,0.25
+Kota Mojokerto,2026,Realisasi,produk oleh-oleh batik,kota mojokerto,lainnya,0,0,1,1,0,0,1,0,0,0.2
+Kota Mojokerto,2026,Realisasi,skywalk mojopahit,jl. gajah mada,lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kota Mojokerto,2026,Realisasi,one school one event (osoe),"taman bahari mojopahit jl.  rejoto, kelurahan pulorejo, kecamatan prajurit kulon, kota mojokerto, jawa timur",alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2026,Realisasi,one village one event (ovoe),"taman bahari mojopahit jl.  rejoto, kelurahan pulorejo, kecamatan prajurit kulon, kota mojokerto, jawa timur",alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Mojokerto,2026,Realisasi,mojopahit run (tahunan),alun alun kota mojokerto,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Mojokerto,2026,Realisasi,wisata petik jeruk,"jl. soekarno , rejoto kec. prajuritkulon kota mojokerto",lainnya,0,0,0,0,0,0,0,1,0,0.1
+Kota Mojokerto,2026,Realisasi,wisata petik jeruk,magersari gang 1 kota mojokerto,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kota Mojokerto,2025,Realisasi,hotel ayola / sunrise hotel,"jl. benteng pancasila no.9, mergelo, balongsari, kec. magersari, kota mojokerto, jawa timur 61314",lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kota Mojokerto,2026,Realisasi,hotel ayola / sunrise hotel,"jl. benteng pancasila no.9, mergelo, balongsari, kec. magersari, kota mojokerto, jawa timur 61314",lainnya,0,0,0,1,0,0,0,0,0,0.0
+Kabupaten Sampang,2024,Perencanaan,desa wisata bira tengah,"jl. batu lenger, desa bira tengah kec. sokobanah kabupaten sampang",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Sampang,2025,Realisasi,desa wisata bira tengah,"jl. batu lenger, desa bira tengah kec. sokobanah kabupaten sampang",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Sampang,2026,Realisasi,desa wisata bira tengah,"jl. batu lenger, desa bira tengah kec. sokobanah kabupaten sampang",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Ponorogo,2025,Realisasi,taman wisata ngembag,"desa ronowijayan, kecamatan siman, kab. ponorogo",alam,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Ponorogo,2025,Realisasi,kawasan wisata telaga ngebel,"gondowido, kec. ngebel, kabupaten ponorogo",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Ponorogo,2026,Perencanaan,wisata edukasi taman jatimori,"plampitan, setono, kec. jenangan, kabupaten ponorogo",alam,0,0,0,0,0,1,1,0,0,0.2
+Kabupaten Kediri,2024,Realisasi,kawasan wisata gunung kelud,"desa sugihwaras, kec. ngancar, kab. kediri",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Kediri,2024,Realisasi,kawasan wisata besuki,"desa jugo, kec. mojo, kab. kediri",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Kediri,2025,Realisasi,wisata air corah,"jl. letjen sutoyo, pare, kab. kediri",alam,1,0,1,1,0,1,1,0,1,0.49999999999999994
+Kabupaten Kediri,2025,Realisasi,taman wisata ubalan,"desa jarak, kec. plosoklaten, kab. kediri",alam,1,0,1,1,0,1,1,1,1,0.6
+Kabupaten Kediri,2026,Perencanaan,marwah tirta & resto 3,"jalan raya kediri - pare no. 246, desa adan-adan, kec. gurah, kab. kediri",lainnya,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata  asta tinggi,jalan asta tinggi desa kebunagung kecamatan kota sumenep,religi,0,0,0,0,0,1,1,1,0,0.4
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata masjid  agung  sumenep,"jalan trunojoyo nomor 6, kelurahan bangselok, kecamatan kota",religi,1,0,0,0,0,1,0,1,0,0.44999999999999996
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata asta sayyid yusuf,"desa padike, kecamatan talango, kabupaten sumenep",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata asta katandur,"asem toronan, desa pamolokan, kecamatan kota sumenep",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata asta   gumuk,desa kalimoo’ok kecamatan kalianget,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata asta joko thole,"dusun sa'asa, desa lanjuk, kecamatan manding",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata  asta k fakih,"desa lembung barat, kecamatan lenteng",religi,0,0,0,0,0,0,1,0,0,0.2
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata asta panaongan,"dusun benteng utara, desa panaongan, kecamatan pasongsongan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata museum keraton sumenep,jl. trunojoyo  6 pajagalan sumenep,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai lombang,desa lombang kecamatan batang - batang,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai slopeng,desa semaan kecamatan dasuk,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai sembilan,desa bringsang kecamatan giligenting,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata boekit tawap lengleng,desa pagar batu kecamtan saronggi,alam_air,0,0,0,0,0,1,1,0,0,0.2
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pulau giliiyang,desa banraas dan desa bancamara,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata bukit tinggi,"dusun billa tompok, desa daramista, kecamatan lenteng",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata taman tectona,desa torbang kecamtan batuan,alam,0,0,0,0,0,1,1,0,0,0.2
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata tirta sumekar indah,jl. raya lenteng km 4 dusun larangan desa torbang kecamatan batuan,lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata mangrove kedatim,desa kebundadap timur kecamtan saronggi,alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata  desa keris aengtongtong,desa aengtongtong kecamatan saronggi,budaya,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata desa wisata semaan,desa semaan kecamatan dasuk,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai matahari,desa lobuk kecamatan bluto,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata aeng somber raje,desa rombiya timur kecamatan ganding,alam_air,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata sumber aeng benger,desa kaduara timur kecamatan pragaan,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai salam,desa saor saebus kecamatan sapeken,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai galung,desa juruan daya kecamatan batu putih,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata pantai badur,desa badur kecamtan batu putih,alam_air,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Sumenep,2024,Realisasi,destinasi wisata wana wisata olbhek,desa jokong - jokong kecamatan kangayan,alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Trenggalek,2026,Pengembangan,destinasi masjid agung baitur rahman,"alamat jl. sunan kalijogo no. 7, jonogaran, ngantru, kecamatan trenggalek, kabupaten trenggalek, jawa timur 66311, indonesia.",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Trenggalek,2026,Pengembangan,destinasi makam mbah mesir,alamat desa semarum kec. durenan kab. trenggalek,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Trenggalek,2026,Pengembangan,destinasimakam mbah nur muzdalifah,alamat dusun santren desa pogalan kec. pogalan kab.trenggalek,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Trenggalek,2026,Pengembangan,"bukit tunggangan,paralayang trenggalek",desa pakis kec. drenan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Trenggalek,2026,Pengembangan,"pantai prigi, pantai karangggongso, pantai mutiara",desa tasikmadu kec. watulimo,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Tuban,2024,Realisasi,makam sunan bonang,"kelurahan kutorejo, kecamatan tuban, kabupaten tuban",religi,1,0,0,0,0,0,1,1,0,0.44999999999999996
+Kabupaten Tuban,2024,Realisasi,pantai boom,"kelurahan kutorejo, kecamatan tuban, kabupaten tuban",religi,0,0,0,0,0,0,0,1,0,0.2
+Kabupaten Tuban,2024,Realisasi,goa akbar,"kelurahan gedongombo, kecamatan semanding, kabupaten tuban",religi,0,0,0,0,0,0,1,1,0,0.30000000000000004
+Kabupaten Tuban,2025,Realisasi,pemandian bektiharjo,"desa bektiharjo, kecamatan semanding, kabupaten tuban",alam_air,0,0,0,0,0,1,1,1,0,0.30000000000000004
+Kabupaten Tuban,2025,Realisasi,pantai kelapa,"kelurahan panyuran, kecamatan palang, kabupaten tuban",religi,0,0,0,0,0,1,1,1,0,0.4
+Kabupaten Tuban,2026,Realisasi,sendang asmoro,"desa ngino, kecamatan semanding, kabupaten tuban",budaya,0,0,0,0,0,1,0,1,0,0.2
+Kabupaten Tuban,2026,Realisasi,wisata pelang,"desa tahulu, kecamatan merakurak, kabupaten tuban",buatan,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Tuban,2026,Realisasi,pantai panduri,"desa tasikharjo, kecamatan jenu, kabupaten tuban",alam_air,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Bojonegoro,2024,Realisasi,kayangan api,"kawasan hutan lindung, desa sendangharjo, kecamatan ngasem, kabupaten bojonegoro, jawa timur.",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bojonegoro,2024,Realisasi,dander waterpark,"desa dander, kecamatan dander, kabupaten bojonegoro, jawa timur.",alam,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Bojonegoro,2024,Realisasi,go fun,"jl. veteran no. 20, jambean, sukorejo, kecamatan bojonegoro, kabupaten bojonegoro, jawa timur.",alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Bojonegoro,2024,Realisasi,rumah tua padangan,"jalan diponegoro nomor 40, rt 04 / rw 04, dusun kalangan, desa padangan, kecamatan padangan, kabupaten bojonegoro, jawa timur",budaya,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Bojonegoro,2024,Realisasi,museum rajekwesi,"jl. pahlawan no. 9, kepatihan, kecamatan bojonegoro, kabupaten bojonegoro, jawa timur.",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bojonegoro,2024,Realisasi,desa wisata sidobandung,"gang nangka iv no. 483, dusun durek, sidobandung, kecamatan balen, kabupaten bojonegoro, jawa timur.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bojonegoro,2024,Realisasi,kampung samin margomulyo,"dusun jepang, desa margomulyo, kecamatan margomulyo, kabupaten bojonegoro, jawa timur",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bojonegoro,2024,Realisasi,masjid wisata religi samin margomulyo,"dusun palkerep, desa sumberejo, kecamatan margomulyo, kabupaten bojonegoro, jawa timur.",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Bojonegoro,2024,Realisasi,galeri bengawan,"desa padang, kecamatan trucuk, kabupaten bojonegoro, jawa timur",lainnya,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Bojonegoro,2024,Realisasi,kampung tumo,"dusun tumo, desa hargomulyo, kecamatan kedewan, kabupaten bojonegoro, jawa timur.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Bojonegoro,2024,Realisasi,waduk pacal,"desa kedungsumber, kecamatan temayang, kabupaten bojonegoro, jawa timur.",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Gresik,2024,Realisasi,kawasan wisata giri,"dusun giri gajah, desa giri, kecamatan kebomas, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Gresik,2024,Realisasi,kawasan wisata malik ibrahim,"jalan malik ibrahim no. 52-62, desa gapuro sukolilo, kecamatan gresik, jawa timur",religi,0,0,0,0,0,0,0,1,0,0.2
+Kabupaten Gresik,2024,Realisasi,kawasan desa leran,"jl. darussalam rt 004 rw 001, desa leran, kecamatan manyar, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Gresik,2025,Realisasi,kawasan wisata giri,"dusun giri gajah, desa giri, kecamatan kebomas, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Gresik,2025,Realisasi,kawasan wisata malik ibrahim,"jalan malik ibrahim no. 52-62, desa gapuro sukolilo, kecamatan gresik, jawa timur",religi,0,0,0,0,0,0,0,1,0,0.2
+Kabupaten Gresik,2025,Realisasi,kawasan desa leran,"jl. darussalam rt 004 rw 001, desa leran, kecamatan manyar, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Gresik,2026,Realisasi,kawasan wisata giri,"dusun giri gajah, desa giri, kecamatan kebomas, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Gresik,2026,Realisasi,kawasan wisata malik ibrahim,"jalan malik ibrahim no. 52-62, desa gapuro sukolilo, kecamatan gresik, jawa timur",religi,0,0,0,0,0,0,0,1,0,0.2
+Kabupaten Gresik,2026,Realisasi,kawasan desa leran,"jl. darussalam rt 004 rw 001, desa leran, kecamatan manyar, kabupaten gresik, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Pasuruan,2024,Realisasi,makam kh abdul hamid,jl. kh. wachid hasyim kel. kebonsari,religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Pasuruan,2024,Realisasi,makam mbah slagah,jl. pahlawan no. 24 kel. pekuncen,religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Pasuruan,2024,Realisasi,makam habib alwi,jl. panglima sudirman no.161 kel. kebonagung,religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Pasuruan,2024,Realisasi,alun-alun kota pasuruan,jl. alun-alun kel. kebonsari dan kel. bangilan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Pasuruan,2024,Realisasi,kampung wisata mebel,jl. basuki rachmad,alam,0,0,0,0,0,0,1,0,0,0.1
+Kota Pasuruan,2025,Realisasi,masjid khas krampyangan,jl. kh. hasyim asy’ari,religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Kediri,2025,Realisasi,kampung wisata halal ngronggo,di kawasan kelurahan ngronggo,lainnya,0,0,1,1,0,0,0,0,1,0.15000000000000002
+Kabupaten Pamekasan,2024,Realisasi,monumen arek lancor,kota pamekasan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2024,Realisasi,pantai talang siring,kecamatan larangan,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2024,Realisasi,pantai jumiang,kecamatan pademawu,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2024,Realisasi,api tak kunjung padam,kecamatan tlanakan,lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Pamekasan,2024,Realisasi,makam ronggosukowati,kecamatan pamekasan,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Pamekasan,2024,Realisasi,pasarean batu ampar,kecamatan proppo,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2024,Realisasi,pasarean joko tarub,kecamatan larangan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2024,Realisasi,masjid agung asy syuhada,kota pamekasan,religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Pamekasan,2025,Realisasi,monumen arek lancor,kota pamekasan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2025,Realisasi,pantai talang siring,kecamatan larangan,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2025,Realisasi,pantai jumiang,kecamatan pademawu,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2025,Realisasi,api tak kunjung padam,kecamatan tlanakan,lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Pamekasan,2025,Realisasi,makam ronggosukowati,kecamatan pamekasan,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Pamekasan,2025,Realisasi,pasarean batu ampar,kecamatan proppo,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2025,Realisasi,pasarean joko tarub,kecamatan larangan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2025,Realisasi,masjid agung asy syuhada,kota pamekasan,religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Pamekasan,2026,Realisasi,monumen arek lancor,kota pamekasan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2026,Realisasi,pantai talang siring,kecamatan larangan,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2026,Realisasi,pantai jumiang,kecamatan pademawu,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2026,Realisasi,api tak kunjung padam,kecamatan tlanakan,lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Pamekasan,2026,Realisasi,makam ronggosukowati,kecamatan pamekasan,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Pamekasan,2026,Realisasi,pasarean batu ampar,kecamatan proppo,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2026,Realisasi,pasarean joko tarub,kecamatan larangan,lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pamekasan,2026,Realisasi,masjid agung asy syuhada,kota pamekasan,religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Probolinggo,2025,Realisasi,pantai bentar,"desa curahsawo, kecamatan gending, kabupaten probolinggo, persis di tepi jalur pantura (arah pasuruan–banyuwangi)",alam_air,0,0,0,0,0,1,0,1,0,0.2
+Kabupaten Probolinggo,2025,Realisasi,bep bumdes,"desa bermi, kecamatan krucil, kabupaten probolinggo, jawa timur",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Probolinggo,2025,Realisasi,pantai bohai,"dusun pesisir, bhinor, kec. paiton, kabupaten probolinggo, jawa timur 67291",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Probolinggo,2025,Realisasi,risky bromo homestay,"jl. raya bromo, rt.02/rw.01, ngepungbarat, ngepung, kec. sukapura, kabupaten probolinggo, jawa timur 67254",alam,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Probolinggo,2025,Realisasi,ranu segaran,"segaran, kec. tiris, kabupaten probolinggo, jawa timur 67287",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Probolinggo,2025,Realisasi,terminal seruni point,"ngadisari, sukapura, area pegunungan, keduwung, kec. puspo, kabupaten probolinggo, jawa timur 67254",alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Probolinggo,2025,Realisasi,pantai bahak,"sawah, curahdringu, kec. tongas, kabupaten probolinggo, jawa timur 67252",alam_air,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Jember,2024,Realisasi,mini zoo,"jl. brawijaya, komplek redjoagung, national rte 3, tanjung, mangli, kaliwates, jember regency, east java 68131",alam,1,0,0,0,0,0,1,1,1,0.39999999999999997
+Kabupaten Jember,2024,Realisasi,perkemahan seger nusantara,perkemahan seger nusantara,lainnya,1,0,0,0,0,1,0,0,1,0.3
+Kabupaten Jember,2024,Realisasi,pt seger nusantara agrobisnis,pt seger nusantara agrobisnis,lainnya,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Jember,2024,Realisasi,masjid chengho,"jl. hayam wuruk no.73, gerdu, sempusari, kec. kaliwates, kabupaten jember, jawa timur 68131",religi,1,0,0,0,0,0,1,0,0,0.35
+Kabupaten Jember,2024,Realisasi,masjid roudhotul muchlisin,"rmfj+3gg, jl. gajah mada no.165, kaliwates kidul, kaliwates, kec. kaliwates, kabupaten jember, jawa timur 68131",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jember,2024,Realisasi,masjid jami' albaitul amien,"jl. sultan agung, tegal rejo, jemberlor, kec. patrang, kabupaten jember, jawa timur 68118",religi,1,0,0,0,0,0,1,0,0,0.35
+Kabupaten Jember,2024,Realisasi,makam kh. ahmad shiddiq,"jl. gajah mada no.128, kaliwates, kec. kaliwates, kabupaten jember, jawa timur 68131",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jember,2024,Realisasi,pantai watu ulo,"desa sumberrejo kecamatan ambulu jember regency, east java 68172",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jember,2024,Realisasi,makam habib sholeh,"dusun krajan desa tanggul kulon kecamatan tanggul kabupaten jember, jawa timur 68155",religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Blitar,2026,Realisasi,makam bung karno,"jl. ir. soekarno no. 152, bendogerit, kec. sananwetan, kota blitar",religi,1,1,0,1,1,0,1,1,0,0.6499999999999999
+Kota Blitar,2026,Realisasi,istana gebang (ndalem gebang),"jl. sultan agung no. 59, sananwetan, kota blitar",budaya,0,1,0,1,1,0,1,1,0,0.4
+Kota Blitar,2026,Realisasi,monumen peta,"jl. sudanco supriadi, bendogerit, kota blitar",budaya,1,1,0,0,0,0,0,0,0,0.25
+Kota Blitar,2026,Realisasi,alun-alun kota blitar & taman pecut samandiman,"jl. merdeka, kepanjen lor, kec. kepanjenkidul, kota blitar.",religi,1,1,0,1,0,0,1,0,0,0.44999999999999996
+Kota Blitar,2026,Realisasi,taman kebon rojo,"jl. diponegoro no. 12, bendogerit, kec. sananwetan, kota blitar.",alam,0,1,0,1,0,1,1,0,0,0.30000000000000004
+Kota Blitar,2026,Realisasi,perpustakaan dan museum bung karno,"jl. kalasan no. 1, bendogerit, kec. sananwetan, kota blitar.",religi,0,1,0,1,1,0,1,0,0,0.4
+Kota Blitar,2026,Realisasi,agrowisata belimbing karangsari,"jl. jeruk, rt.002/rw.006, karangsari, kec. sukorejo, kota blitar.",lainnya,0,1,0,1,1,0,1,0,0,0.30000000000000004
+Kota Blitar,2026,Realisasi,blitar green park,taman asri di bendogerit,alam,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kota Blitar,2026,Realisasi,makam adipati aryo blitar,"jl. pamungkur, sukorejo",religi,1,1,0,0,0,0,1,1,1,0.6
+Kota Blitar,2026,Realisasi,taman kebon rojo,jl. diponegoro,religi,1,0,0,1,0,1,1,1,1,0.6
+Kota Blitar,2026,Realisasi,sirkuit green park blitar,di kawasan bendogerit,religi,1,0,0,1,0,1,1,1,1,0.6
+Kabupaten Blitar,2025,Realisasi,pantai serang,desa serang kecamatan panggungrejo,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampung budaya polowijen,"jl. polowijen ii, kel. polowijen, kec. blimbing, kota malang.",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampung bamboo mewek park,"rt 04 rw 04 kel. tunjungsekar kec. lowokwaru, kota malang",lainnya,0,0,0,0,0,1,0,0,0,0.1
+Kota Malang,2024,Pengembangan,kampung keramik dinoyo,"jl. mt haryono gang ix–xi, kelurahan dinoyo, kecamatan lowokwaru, kota malang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampung tridi (3d),"jl temenggungan ledok, ksatrian, kec. blimbing, kota malang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,glintung water street,"jl. letjen s. parman gg. vii, rw 23, kel. purwantoro, kec. blimbing, kota malang.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampung biru arema,"jl. embong brantas, kel. kiduldalem, kec. klojen, kota malang.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampung gribig religius,"jl. ki ageng gribig, kel. madyopuro, kec. kedungkandang, kota malang",religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Malang,2024,Pengembangan,kampung satrio turonggo jati,"kel. bumiayu, kec. kedungkandang, kota malang",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,kampoeng heritage kajoetangan,"jl. basuki rahmat, kauman, kec. klojen, kota malang",religi,0,0,0,0,0,0,0,0,0,0.1
+Kota Malang,2024,Pengembangan,kampung warna warni jodipan,"jl. muharto gg. 7, kel. jodipan, kec. blimbing, kota malang.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Realisasi,museum mpu purwa,"perum griyashanta blok b no. 210 kel. mojolangu, kec. lowokwaru, kota malang",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Realisasi,museum brawijaya,"jl. ijen no. 25 a, kel. gading kasri, kec. klojen, kota malang",budaya,0,0,0,0,0,0,0,1,0,0.1
+Kota Malang,2024,Realisasi,alun alun kota malang,"jl. merdeka selatan, kel. kiduldalem, kec. klojen, kota malang.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Pengembangan,wisata belanja tugu gajayana,"jl. tugu, kel. kiduldalem, kec. klojen, kota malang.",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Realisasi,club house istana dieng,"jl. istana dieng gardenia, kel. pisang candi, kec. sukun, kota malang.",buatan,0,0,0,0,0,0,0,0,0,0.0
+Kota Malang,2024,Realisasi,eco club citra garden,"jl. raya citragarden city malang, kel. buring, kec. kedungkandang, kota malang.",buatan,0,0,0,0,0,1,0,0,0,0.1
+Kabupaten Tulungagung,2026,Realisasi,bumi perkemahan jurang senggani,"desa nglurup, kec. sendang",alam,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Tulungagung,2026,Realisasi,waduk wonorejo,desa wonorejo kec. pagerwojo,alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Tulungagung,2026,Realisasi,taman alon-alon,kel. kampungdalem kec. tulungagung,religi,1,0,0,0,0,1,1,1,0,0.5499999999999999
+Kabupaten Tulungagung,2026,Realisasi,ori green,desa sendang kec. sendang,buatan,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Tulungagung,2026,Realisasi,pantai klatak,desa keboireng kec. besuki,alam_air,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Tulungagung,2026,Realisasi,pantai gemah-bayem,desa keboireng kec. besuki,alam_air,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Tulungagung,2026,Realisasi,pantai sine,desa kalibatur kec. kalidawir,alam_air,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Situbondo,2024,Realisasi,masjid an-nur,kp. bederan barat rt.03 rw.01 desa bederan kec. sumbermalang kab.situbondo jawa timur,religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Situbondo,2024,Realisasi,mushalla ar-rumi,kp. blibis rt.008 rw. 004 desa sliwung,lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Situbondo,2024,Realisasi,mushalla at-taib,"jl. hasan asegaf gang 2, rt.03 rw.03 link. parse kel. dawuhan kec. situbondo kab.situbondo prov. jawa timur",lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Situbondo,2026,Realisasi,mushalla at-taqwa,jl.peleyan. gang pramuka .patokan utara,lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kota Madiun,2024,Realisasi,pahlawan religi center,"jl. pahlawan, kota madiun",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Madiun,2024,Realisasi,masjid nurhidayatulloh-kuncen.,"jl. raya mayjen di. panjaitan no.17 banjarejo, taman, madiun, jawa timur 63137",religi,1,0,0,0,0,0,1,0,0,0.35
+Kota Madiun,2024,Realisasi,makam kuno kuncen,"kuncen, kec. madiun, kota madiun, jawa timur 63135",religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Madiun,2025,Realisasi,pahlawan religi center,"jl. pahlawan, kota madiun",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Madiun,2025,Realisasi,masjid nurhidayatulloh-kuncen.,"jl. raya mayjen di. panjaitan no.17 banjarejo, taman, madiun, jawa timur 63137",religi,1,0,0,0,0,0,1,0,0,0.35
+Kota Madiun,2025,Realisasi,makam kuno kuncen,"kuncen, kec. madiun, kota madiun, jawa timur 63135",religi,1,0,0,0,0,0,0,0,0,0.25
+Kota Madiun,2026,Realisasi,pahlawan religi center,"jl. pahlawan, kota madiun",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kota Madiun,2026,Realisasi,masjid nurhidayatulloh-kuncen.,"jl. raya mayjen di. panjaitan no.17 banjarejo, taman, madiun, jawa timur 63137",religi,1,0,0,0,0,0,1,0,0,0.35
+Kota Madiun,2026,Realisasi,makam kuno kuncen,"kuncen, kec. madiun, kota madiun, jawa timur 63135",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Nganjuk,2024,Realisasi,goa margo tresn,desa cabean kec. ngluyu kab. nganjuk,lainnya,1,0,0,1,1,0,0,0,1,0.3
+Kabupaten Nganjuk,2024,Realisasi,air merambat roro kuning,"desa bajulan, kec. loceret, kab. nganjuk",alam,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Nganjuk,2025,Realisasi,air terjun sedudo,"desa ngliman, kec. sawahan, kab. nganjuk",alam_air,1,1,0,0,1,0,0,0,0,0.35
+Kabupaten Nganjuk,2026,Realisasi,taman rekreasi anjuk ladang,keluarahan ploso kec. nganjuk kab. nganjuk,alam,1,1,0,1,1,1,1,1,1,0.7
+Kabupaten Nganjuk,2026,Realisasi,kolam renang sri tanjung,desa tanjungrejo kec. loceret kab. nganjuk,alam_air,1,1,0,0,1,0,0,0,0,0.35
+Kabupaten Mojokerto,2024,Realisasi,claket adventure park,"dusun sembong, desa claket, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,joglo park,"jalan pacet no.km.3, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Mojokerto,2024,Realisasi,pacet mini park,"jl. pacet no.km. 55, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,parimas,"jl. mojosari - pacet no.km.10, dusun wonosari, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,qoem - qoem,"desa padusan, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,bernah de valley,"jl. raya tirtowening, paras, kembangbelor, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,sumber gempong,"sukorame, desa ketapanrame, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,taman ghanjaran,"sukorame, desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Mojokerto,2024,Realisasi,sasana krida,"tumpul jati, desa jatijejer, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,waterland,"jl. by pass mojokerto no.km. 54, kedungpring, jampirogo, kecamatan sooko",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,balekambang,"slawe, padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,padi park,"desa padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,intan abatani,"jl. mayjen sungkono, sidokerto, pulorejo, kecamatan dawarblandong",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,bukit kayoe putih,"desa jetis, kecamatan jetis",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,makam troloyo,"desa sentonorejo, kecamatan trowulan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Mojokerto,2024,Realisasi,petirtaan jolotundo,"desa seloliman, kecamatan trawas",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,ubalan waterpark,"desa pacet, kecamatan pacet",buatan,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,pemandian air panas padusan,"desa padusan, kecamatan pacet",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,air terjun dlundung,"desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2024,Realisasi,wisata desa bmj mojopahit,"randugenengan, kecamatan dlanggu",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,claket adventure park,"dusun sembong, desa claket, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,joglo park,"jalan pacet no.km.3, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Mojokerto,2025,Realisasi,pacet mini park,"jl. pacet no.km. 55, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,parimas,"jl. mojosari - pacet no.km.10, dusun wonosari, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,qoem - qoem,"desa padusan, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,bernah de valley,"jl. raya tirtowening, paras, kembangbelor, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,sumber gempong,"sukorame, desa ketapanrame, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,taman ghanjaran,"sukorame, desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Mojokerto,2025,Realisasi,sasana krida,"tumpul jati, desa jatijejer, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,waterland,"jl. by pass mojokerto no.km. 54, kedungpring, jampirogo, kecamatan sooko",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,balekambang,"slawe, padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,padi park,"desa padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,intan abatani,"jl. mayjen sungkono, sidokerto, pulorejo, kecamatan dawarblandong",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,bukit kayoe putih,"desa jetis, kecamatan jetis",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,makam troloyo,"desa sentonorejo, kecamatan trowulan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Mojokerto,2025,Realisasi,petirtaan jolotundo,"desa seloliman, kecamatan trawas",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,ubalan waterpark,"desa pacet, kecamatan pacet",buatan,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,pemandian air panas,"desa padusan, kecamatan pacet",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,air terjun dlundung,"desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2025,Realisasi,wisata desa bmj mojopahit,"randugenengan, kecamatan dlanggu",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,claket adventure park,"dusun sembong, desa claket, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,joglo park,"jalan pacet no.km.3, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,1,0,0.1
+Kabupaten Mojokerto,2026,Realisasi,pacet mini park,"jl. pacet no.km. 55, dusun randegan, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,parimas,"jl. mojosari - pacet no.km.10, dusun wonosari, warugunung, kecamatan pacet",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,qoem - qoem,"desa padusan, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,bernah de valley,"jl. raya tirtowening, paras, kembangbelor, kecamatan pacet",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,sumber gempong,"sukorame, desa ketapanrame, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,taman ghanjaran,"sukorame, desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,1,0,0,0.1
+Kabupaten Mojokerto,2026,Realisasi,sasana krida,"tumpul jati, desa jatijejer, kecamatan trawas",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,waterland,"jl. by pass mojokerto no.km. 54, kedungpring, jampirogo, kecamatan sooko",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,balekambang,"slawe, padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,padi park,"desa padi, kecamatan gondang",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,intan abatani,"jl. mayjen sungkono, sidokerto, pulorejo, kecamatan dawarblandong",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,bukit kayoe putih,"desa jetis, kecamatan jetis",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,makam troloyo,"desa sentonorejo, kecamatan trowulan",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Mojokerto,2026,Realisasi,petirtaan jolotundo,"desa seloliman, kecamatan trawas",budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,ubalan waterpark,"desa pacet, kecamatan pacet",buatan,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,pemandian air panas,"desa padusan, kecamatan pacet",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,air terjun dlundung,"desa ketapanrame, kecamatan trawas",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Mojokerto,2026,Realisasi,wisata desa bmj mojopahit,"randugenengan, kecamatan dlanggu",lainnya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Pacitan,2026,Realisasi,pantai pancer door,"kelurahan ploso, kecamatan pacitan, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,0,1,0,0.35
+Kabupaten Pacitan,2024,Realisasi,pantai srau,"desa candi, kecamatan pringkuku, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,0,0,1,0.3
+Kabupaten Pacitan,2024,Realisasi,pantai buyutan,"desa kalak, kecamatan donorojo, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,0,0,0,0.25
+Kabupaten Pacitan,2024,Realisasi,pantai watu karung,"desa watukarung, kecamatan pringkuku, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,0,0,0,0.25
+Kabupaten Pacitan,2024,Realisasi,pantai ngiroboyo,"desa sendang, kecamatan donorojo, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,1,0,0,0.35
+Kabupaten Pacitan,2024,Realisasi,pantai pangasan,"desa kalipelus, kecamatan kebonagung, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Pacitan,2024,Realisasi,sungai maron,"desa dersono, kecamatan pringkuku kabupaten pacitan, jawa timur",lainnya,1,0,0,1,0,0,0,0,0,0.15
+Kabupaten Pacitan,2024,Realisasi,pantai klayar,"desa sendang, kecamatan donorojo, kabupaten pacitan, jawa timur",alam_air,1,0,0,0,1,0,0,0,1,0.3
+Kabupaten Ngawi,2024,Realisasi,kebun teh jamus,"jamus, rw.04, jamus, girikerto, kec. sine, kabupaten ngawi, jawa timur 63264",alam,1,1,1,1,0,1,1,0,0,0.5499999999999999
+Kabupaten Ngawi,2024,Realisasi,taman wisata tawun,"desa tawun, kecamatan kasreman, kabupaten ngawi, jawa timur",alam,1,0,1,1,0,1,1,0,1,0.49999999999999994
+Kabupaten Ngawi,2024,Realisasi,sumber koso,"dusun jengkoro, desa girikerto, kecamatan sine, kabupaten ngawi, jawa timur.",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2024,Realisasi,air terjun pengantin,"sabrang, rt.03/rw.01, besek, hargomulyo, kec. ngrambe, kabupaten ngawi, jawa timur 63263",alam,1,0,1,1,0,0,1,0,0,0.35
+Kabupaten Ngawi,2024,Realisasi,kayangan,"desa brubuh, kecamatan jogorogo, kabupaten ngawi, jawa timur (berada di kawasan lereng gunung lawu).",alam,1,1,1,1,0,0,1,1,1,0.6
+Kabupaten Ngawi,2024,Realisasi,srambang,"desa girimulyo, kecamatan jogorogo, kabupaten ngawi, jawa timur",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2024,Realisasi,hargo dumilah,"kecamatan ngrambe, kabupaten ngawi, jawa timur.",alam_air,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kabupaten Ngawi,2024,Realisasi,argo munung,"desa karanggupito, kec. kendal, kab. ngawi, jawa timur",alam_air,1,0,1,1,0,1,1,1,1,0.6
+Kabupaten Ngawi,2024,Realisasi,trinil,"dukuh pilang, desa kawu, kecamatan kedunggalar, kabupaten ngawi, jawa timur.",budaya,0,0,1,1,0,0,1,0,1,0.25
+Kabupaten Ngawi,2025,Realisasi,kebun teh jamus,"jamus, rw.04, jamus, girikerto, kec. sine, kabupaten ngawi, jawa timur 63264",alam,1,1,1,1,0,1,1,0,0,0.5499999999999999
+Kabupaten Ngawi,2025,Realisasi,taman wisata tawun,"desa tawun, kecamatan kasreman, kabupaten ngawi, jawa timur",alam,1,0,1,1,0,1,1,0,1,0.49999999999999994
+Kabupaten Ngawi,2025,Realisasi,sumber koso,"dusun jengkoro, desa girikerto, kecamatan sine, kabupaten ngawi, jawa timur.",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2025,Realisasi,air terjun pengantin,"sabrang, rt.03/rw.01, besek, hargomulyo, kec. ngrambe, kabupaten ngawi, jawa timur 63263",alam,1,0,1,1,0,0,1,0,0,0.35
+Kabupaten Ngawi,2025,Realisasi,kayangan,"desa brubuh, kecamatan jogorogo, kabupaten ngawi, jawa timur (berada di kawasan lereng gunung lawu).",alam,1,1,1,1,0,0,1,1,1,0.6
+Kabupaten Ngawi,2025,Realisasi,srambang,"desa girimulyo, kecamatan jogorogo, kabupaten ngawi, jawa timur",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2025,Realisasi,hargo dumilah,"kecamatan ngrambe, kabupaten ngawi, jawa timur.",alam_air,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kabupaten Ngawi,2025,Realisasi,argo munung,"desa karanggupito, kec. kendal, kab. ngawi, jawa timur",alam_air,1,0,1,1,0,1,1,1,1,0.6
+Kabupaten Ngawi,2025,Realisasi,trinil,"dukuh pilang, desa kawu, kecamatan kedunggalar, kabupaten ngawi, jawa timur.",budaya,0,0,1,1,0,0,1,0,1,0.25
+Kabupaten Ngawi,2026,Realisasi,kebun teh jamus,"jamus, rw.04, jamus, girikerto, kec. sine, kabupaten ngawi, jawa timur 63264",alam,1,1,1,1,0,1,1,0,0,0.5499999999999999
+Kabupaten Ngawi,2026,Realisasi,taman wisata tawun,"desa tawun, kecamatan kasreman, kabupaten ngawi, jawa timur",alam,1,0,1,1,0,1,1,0,1,0.49999999999999994
+Kabupaten Ngawi,2026,Realisasi,sumber koso,"dusun jengkoro, desa girikerto, kecamatan sine, kabupaten ngawi, jawa timur.",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2026,Realisasi,air terjun pengantin,"sabrang, rt.03/rw.01, besek, hargomulyo, kec. ngrambe, kabupaten ngawi, jawa timur 63263",alam,1,0,1,1,0,0,1,0,0,0.35
+Kabupaten Ngawi,2026,Realisasi,kayangan,"desa brubuh, kecamatan jogorogo, kabupaten ngawi, jawa timur (berada di kawasan lereng gunung lawu).",alam,1,1,1,1,0,0,1,1,1,0.6
+Kabupaten Ngawi,2026,Realisasi,srambang,"desa girimulyo, kecamatan jogorogo, kabupaten ngawi, jawa timu",alam,1,0,1,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Ngawi,2026,Realisasi,hargo dumilah,"kecamatan ngrambe, kabupaten ngawi, jawa timur.",alam_air,1,0,0,1,0,1,1,1,1,0.49999999999999994
+Kabupaten Ngawi,2026,Realisasi,argo munung,"desa karanggupito, kec. kendal, kab. ngawi, jawa timur",alam_air,1,0,1,1,0,1,1,1,1,0.6
+Kabupaten Ngawi,2026,Realisasi,trinil,"dukuh pilang, desa kawu, kecamatan kedunggalar, kabupaten ngawi, jawa timur.",budaya,0,0,1,1,0,0,1,0,1,0.25
+Kabupaten Ngawi,2026,Realisasi,kolam renang sor pinus,"desa sidorejo, kecamatan kendal, kabupaten ngawi, adalah bumi perkemahan gendingan",alam,1,0,0,1,0,1,1,0,1,0.39999999999999997
+Kabupaten Magetan,2024,Realisasi,kampung madinah temboro,"desa temboro, kecamatan karas, kabupaten magetan, jawa timur",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Magetan,2026,Perencanaan,kebun refugia,"jalan raya sarangan, kelurahan plaosan, kecamatan plaosan, kabupaten magetan, jawa timur",alam_air,0,0,0,0,0,0,1,1,0,0.2
+Kabupaten Magetan,2026,Realisasi,telaga sarangan,"kelurahan sarangan, kecamatan plaosan, kabupaten magetan, jawa timur",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Magetan,2026,Realisasi,kampung susu singolangu,"lingkungan singolangu, kelurahan sarangan, kecamatan plaosan, kabupaten magetan, jawa timur",alam_air,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2024,Realisasi,masjid h. moeldoko,kec. bandar kedungmulyo,religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2024,Realisasi,museum islam indonesia kh. hasyim ashari,kec. diwek,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2024,Realisasi,kawasan wisata religi makam gus dur,kec. diwek,religi,0,0,0,0,0,1,0,0,0,0.2
+Kabupaten Jombang,2024,Realisasi,makam sayyid ismail,"ds. janti, jogoroto",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2024,Realisasi,makam kh. bisri syansuri,"ds. denanyar, jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2024,Realisasi,makam mbah buyut sona,"ds. karangpakis, kec. kabuh",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2024,Realisasi,makam kh. sanusi abdul gofar,"ds. kauman, kec. kabuh",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2024,Realisasi,sendang made,desa  made. kec. kudu,lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2024,Realisasi,petirtaan sumberbeji,"desa kesamben, kec. ngoro",budaya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2024,Realisasi,situs gunung pucangan,"ds. cupak, kec. ngusikan",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2024,Realisasi,makam sayyid abdurohman,"ds. pagerwojo, kec. perak",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2024,Realisasi,makam kh. romly tamim,"ds. rejoso, kec. peterongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2024,Realisasi,makam kh. wahab hasbullah,"ds. tambakrejo, kec. jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2024,Realisasi,makam sayyid sulaiman,"ds. mancilan, kec. mojoagung",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2024,Realisasi,wisata lembah giri gunung kuncung,kec. wonosalam,religi,1,0,0,0,0,0,1,0,0,0.35
+Kabupaten Jombang,2025,Realisasi,masjid h. moeldoko,kec. bandar kedungmulyo,religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2025,Realisasi,museum islam indonesia kh. hasyim ashari,kec. diwek,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2025,Realisasi,kawasan wisata religi makam gus dur,kec. diwek,religi,0,0,0,0,0,1,0,0,0,0.2
+Kabupaten Jombang,2025,Realisasi,makam sayyid ismail,"ds. janti, jogoroto",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2025,Realisasi,makam kh. bisri syansuri,"ds. denanyar, jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2025,Realisasi,makam mbah buyut sona,"ds. karangpakis, kec. kabuh",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2025,Realisasi,makam kh. sanusi abdul gofar,"ds. kauman, kec. kabuh",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2025,Realisasi,sendang made,desa  made. kec. kudu,lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2025,Realisasi,petirtaan sumberbeji,"desa kesamben, kec. ngoro",budaya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2025,Realisasi,situs gunung pucangan,"ds. cupak, kec. ngusikan",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2025,Realisasi,makam sayyid abdurohman,"ds. pagerwojo, kec. perak",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2025,Realisasi,makam kh. romly tamim,"ds. rejoso, kec. peterongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2025,Realisasi,makam kh. wahab hasbullah,"ds. tambakrejo, kec. jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2025,Realisasi,makam sayyid sulaiman,"ds. mancilan, kec. mojoagung",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2025,Realisasi,wisata lembah giri gunung kuncung,kec. wonosalam,religi,1,0,0,0,0,0,1,0,0,0.35
+Kabupaten Jombang,2026,Realisasi,masjid h. moeldoko,kec. bandar kedungmulyo,religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2026,Realisasi,museum islam indonesia kh. hasyim ashari,kec. diwek,budaya,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2026,Realisasi,kawasan wisata religi makam gus dur,kec. diwek,religi,0,0,0,0,0,1,0,0,0,0.2
+Kabupaten Jombang,2026,Realisasi,makam sayyid ismail,"ds. janti, jogoroto",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2026,Realisasi,makam kh. bisri syansuri,"ds. denanyar, jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2026,Realisasi,makam mbah buyut sona,"ds. karangpakis, kec. kabuh",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2026,Realisasi,makam kh. sanusi abdul gofar,"ds. kauman, kec. kabuh",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2026,Realisasi,sendang made,desa  made. kec. kudu,lainnya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2026,Realisasi,petirtaan sumberbeji,"desa kesamben, kec. ngoro",budaya,1,0,0,0,0,0,0,0,0,0.15
+Kabupaten Jombang,2026,Realisasi,situs gunung pucangan,"ds. cupak, kec. ngusikan",alam,0,0,0,0,0,0,0,0,0,0.0
+Kabupaten Jombang,2026,Realisasi,makam sayyid abdurohman,"ds. pagerwojo, kec. perak",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2026,Realisasi,makam kh. romly tamim,"ds. rejoso, kec. peterongan",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Jombang,2026,Realisasi,makam kh. wahab hasbullah,"ds. tambakrejo, kec. jombang",religi,1,1,0,0,0,0,0,0,0,0.35
+Kabupaten Jombang,2026,Realisasi,makam sayyid sulaiman,"ds. mancilan, kec. mojoagung",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Jombang,2026,Realisasi,wisata lembah giri gunung kuncung,kec. wonosalam,religi,1,0,0,0,0,0,1,0,0,0.35
+Kabupaten Bangkalan,2024,Realisasi,makam syaichona cholil,jl. martajasah,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Bangkalan,2024,Realisasi,makam sultan abdul kadirun,kelurahan demangan,religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Bangkalan,2024,Realisasi,makam aer mata ebhu,arosbaya,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Bangkalan,2025,Realisasi,makam sunan cendana,kwanyar,religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Malang,2024,Realisasi,masjid bihaaru bahri / masjid tiban,"jalan kh. wahid hasyim gang anggur no.10, rt 27 / rw 06 desa sananrejo, turen, kabupaten malang",religi,1,0,0,0,0,0,0,1,0,0.35
+Kabupaten Malang,2025,Realisasi,masjid bihaaru bahri / masjid tiban,"jalan kh. wahid hasyim gang anggur no.10, rt 27 / rw 06 desa sananrejo, turen, kabupaten malang",religi,1,0,0,0,0,0,0,1,0,0.35
+Kabupaten Malang,2026,Realisasi,masjid bihaaru bahri / masjid tiban,"jalan kh. wahid hasyim gang anggur no.10, rt 27 / rw 06 desa sananrejo, turen, kabupaten malang",religi,1,0,0,0,0,0,0,1,0,0.35
+Kabupaten Pasuruan,2024,Realisasi,taman safari indonesia ii jatim,"gn. princi, jatiarjo, kec. prigen, pasuruan, jawa timur 67157",religi,1,0,0,0,1,0,1,0,1,0.49999999999999994
+Kabupaten Pasuruan,2024,Realisasi,kebun pak budi,"sekar mojo, kec. purwosari, pasuruan, jawa timur 67162",alam,1,1,0,0,1,1,1,1,0,0.6499999999999999
+Kabupaten Pasuruan,2024,Realisasi,kebun kurma,"karanglo, sukorejo, kec. sukorejo, pasuruan, jawa timur 67161",alam,1,1,0,1,1,0,1,0,0,0.44999999999999996
+Kabupaten Pasuruan,2024,Realisasi,saygon waterpark,"sengon, pucangsari, kec. purwosari, pasuruan, jawa timur 67162",buatan,0,1,0,1,1,1,1,0,1,0.45
+Kabupaten Pasuruan,2024,Realisasi,masjid cheng ho & rest area,"jl. raya kasri no. 18, petungasri, kec. pandaan, kab. pasuruan",religi,1,1,0,1,0,0,1,0,0,0.44999999999999996
+Kabupaten Pasuruan,2024,Realisasi,pemandian alam banyubiru,"desa sumber rejo, kec. winongan, kab. pasuruan",alam_air,1,1,0,1,0,0,0,0,0,0.25
+Kabupaten Pasuruan,2024,Realisasi,wisata ranting sewu,"jl. klagen, bakalan, durensewu, kec. pandaan, pasuruan, jawa timur 67156",lainnya,1,1,0,1,1,0,1,1,1,0.6
+Kabupaten Pasuruan,2024,Realisasi,petirtaan belahan,"belahan jowo, wonosunyo, kec. gempol, pasuruan, jawa timur 67155",religi,1,1,0,1,0,0,1,1,1,0.6
+Kabupaten Pasuruan,2024,Realisasi,makam mbah segoropuro,"krajan, segoropuro, kec. rejoso, pasuruan, jawa timur 67181",religi,1,1,0,1,1,0,1,1,1,0.7
+Kabupaten Pasuruan,2024,Realisasi,makam mbah ratu ayu,"jl. untung surapati, wetanalon, kersikan, kec. bangil, pasuruan, jawa timur 67153",religi,1,1,0,1,1,0,1,1,1,0.7
+Kabupaten Pasuruan,2024,Realisasi,tnbts (gunung bromo),"desa wonokitri, kecamatan tosari, kabupaten pasuruan, jawa timur",alam,1,1,0,1,0,0,1,0,1,0.39999999999999997
+Kabupaten Pasuruan,2024,Realisasi,danau ranu grati,"desa ranuklindunga n, kecamatan grati, kabupaten pasuruan, jawa timur",alam_air,1,1,0,1,1,1,1,1,1,0.7
+Kabupaten Pasuruan,2024,Realisasi,air terjun kakek bodo,"jl. taman wisata no.541, area sawah/kebun, prigen, kec. prigen, pasuruan, jawa timur 67157",alam,1,1,0,1,1,0,1,1,1,0.6
+Kabupaten Pasuruan,2025,Realisasi,pemandian telogo sewu pandaan,"desa durensewu, klagen, durensewu, pandaan, pasuruan, jawa timur, 67156",alam_air,1,1,0,1,1,1,1,0,1,0.6
+Kabupaten Pasuruan,2026,Perencanaan,pemandian taman ria suropati,"rangge timur, ranggeh, kec. gondang wetan, pasuruan, jawa timur 67174",alam_air,1,1,0,1,1,1,1,0,1,0.6
+Kabupaten Pasuruan,2026,Realisasi,pintu langit,"l. raya tulang, ledug, kec. prigen, pasuruan, jawa timur 67157",religi,1,1,0,1,0,1,0,0,0,0.44999999999999996
+Kabupaten Sidoarjo,2024,Realisasi,makam kh ali mas'ud,"kompleks makam islam pagerwojo, buduran, sidoarjo.",religi,0,0,0,0,0,0,0,0,0,0.1
+Kabupaten Sidoarjo,2024,Realisasi,masjid agung sidoarjo,"jl. sultan agung no.36, gajah timur, magersari, sidoarjo",religi,1,0,0,0,0,0,0,0,0,0.25
+Kabupaten Sidoarjo,2024,Realisasi,masjid jami' al abror,"dusun kauman, kelurahan pekauman, kecamatan sidoarjo, sidoarjo",religi,1,0,0,0,0,0,0,0,0,0.25
