@@ -1,0 +1,92 @@
+<mxfile host="65bd71144e">
+    <diagram id="2DzeWD81SfVNxoXzf-MZ" name="Page-1">
+        <mxGraphModel dx="1156" dy="895" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-2" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VmcpduhJHaJKDlSH4Y0j-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Mulai" vertex="1">
+                    <mxGeometry height="80" width="120" x="330" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-3" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Identifikasi Masalah&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-5" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-3" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-4">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="270" y="340"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-6" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-3" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="510" y="340"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Pengumpulan Data&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-7" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-9">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="270" y="530"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Preprocess Data&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="210" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-8" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-5" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-9">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="510" y="530"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Pengembangan Instrumen Penilaian Ramah Muslim&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="450" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-10" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-6" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Implementasi Algoritma GA, LS,&amp;nbsp; dan GALS&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="595" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-12" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-7" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Eksperimen dan analisis hasil&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="790" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-11" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-8" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Pengembangan Aplikasi ???&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="690" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-9" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-9" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Formulasi pemoidelan Orienteering Problem&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="s88-vYGX_n8wgzXIwcyF-4" edge="1" parent="1" source="VmcpduhJHaJKDlSH4Y0j-10" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VmcpduhJHaJKDlSH4Y0j-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;Studi Literatur&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="VmcpduhJHaJKDlSH4Y0j-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Selesai" vertex="1">
+                    <mxGeometry height="80" width="120" x="330" y="890" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
