@@ -16,8 +16,8 @@ Ganti placeholder `URL_DATASET_...` dengan tautan dataset yang sesuai.
 - [ ] Kota Malang — Dataset: [PLACEHOLDER: link dataset Kota Malang](URL_DATASET_KOTA_MALANG)
 - [ ] Kota Mojokerto — Dataset: [PLACEHOLDER: link dataset Kota Mojokerto](URL_DATASET_KOTA_MOJOKERTO)
 - [ ] Kota Pasuruan — Dataset: [PLACEHOLDER: link dataset Kota Pasuruan](URL_DATASET_KOTA_PASURUAN)
-- [x] Kota Probolinggo — Dataset: [PLACEHOLDER: link dataset Kota Probolinggo](https://satudata.probolinggokota.go.id/tr/dataset/daftar-usaha-restoran-di-kota-probolinggo/resource/6a1b302a-1c4c-4311-914c-46b081eef5ac)
-- [x] Kota Surabaya — Dataset: [PLACEHOLDER: link dataset Kota Surabaya](https://www.surabaya.go.id/uploads/attachments/2020/8/51014/resto.pdf?1597724514) (alternative available at CKAN)
+- [x] Kota Probolinggo — Dataset: [Satudata Kota Probolinggo 2025](https://satudata.probolinggokota.go.id/tr/dataset/daftar-usaha-restoran-di-kota-probolinggo/resource/6a1b302a-1c4c-4311-914c-46b081eef5ac)
+- [x] Kota Surabaya — Dataset: [Surabaya 2020](https://www.surabaya.go.id/uploads/attachments/2020/8/51014/resto.pdf?1597724514) (alternative available at CKAN)
 
 ## Kabupaten
 
@@ -28,7 +28,7 @@ Ganti placeholder `URL_DATASET_...` dengan tautan dataset yang sesuai.
 - [ ] Kabupaten Bondowoso — Dataset: [PLACEHOLDER: link dataset Kabupaten Bondowoso](URL_DATASET_KABUPATEN_BONDOWOSO)
 - [ ] Kabupaten Gresik — Dataset: [PLACEHOLDER: link dataset Kabupaten Gresik](URL_DATASET_KABUPATEN_GRESIK)
 - [ ] Kabupaten Jember — Dataset: [PLACEHOLDER: link dataset Kabupaten Jember](URL_DATASET_KABUPATEN_JEMBER)
-- [ ] Kabupaten Jombang — Dataset: [PLACEHOLDER: link dataset Kabupaten Jombang](URL_DATASET_KABUPATEN_JOMBANG)
+- [x] Kabupaten Jombang — Dataset: [BPS Jombang 2020](https://jombangkab.bps.go.id/id/statistics-table/1/NDU5MyMx/restoran-dan-rumah-makan-di-kabupaten-jombang.html)
 - [ ] Kabupaten Kediri — Dataset: [PLACEHOLDER: link dataset Kabupaten Kediri](URL_DATASET_KABUPATEN_KEDIRI)
 - [ ] Kabupaten Lamongan — Dataset: [PLACEHOLDER: link dataset Kabupaten Lamongan](URL_DATASET_KABUPATEN_LAMONGAN)
 - [ ] Kabupaten Lumajang — Dataset: [PLACEHOLDER: link dataset Kabupaten Lumajang](URL_DATASET_KABUPATEN_LUMAJANG)
@@ -43,7 +43,7 @@ Ganti placeholder `URL_DATASET_...` dengan tautan dataset yang sesuai.
 - [ ] Kabupaten Pasuruan — Dataset: [PLACEHOLDER: link dataset Kabupaten Pasuruan](URL_DATASET_KABUPATEN_PASURUAN)
 - [ ] Kabupaten Ponorogo — Dataset: [PLACEHOLDER: link dataset Kabupaten Ponorogo](URL_DATASET_KABUPATEN_PONOROGO)
 - [ ] Kabupaten Probolinggo — Dataset: [PLACEHOLDER: link dataset Kabupaten Probolinggo]()
-- [x] Kabupaten Sampang — Dataset: [PLACEHOLDER: link dataset Kabupaten Sampang](https://ckan.sampangkab.go.id/en/dataset/data-usaha-dan-rumah-makan-tahun-2023)
+- [x] Kabupaten Sampang — Dataset: [CKAN Sampang 2023](https://ckan.sampangkab.go.id/en/dataset/data-usaha-dan-rumah-makan-tahun-2023)
 - [ ] Kabupaten Sidoarjo — Dataset: [PLACEHOLDER: link dataset Kabupaten Sidoarjo](URL_DATASET_KABUPATEN_SIDOARJO)
 - [ ] Kabupaten Situbondo — Dataset: [PLACEHOLDER: link dataset Kabupaten Situbondo](URL_DATASET_KABUPATEN_SITUBONDO)
 - [ ] Kabupaten Sumenep — Dataset: [PLACEHOLDER: link dataset Kabupaten Sumenep](URL_DATASET_KABUPATEN_SUMENEP)
