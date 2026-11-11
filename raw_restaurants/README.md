@@ -41,7 +41,7 @@ Ganti placeholder `URL_DATASET_...` dengan tautan dataset yang sesuai.
 - [ ] Kabupaten Pacitan — Dataset: [PLACEHOLDER: link dataset Kabupaten Pacitan](URL_DATASET_KABUPATEN_PACITAN)
 - [ ] Kabupaten Pamekasan — Dataset: [PLACEHOLDER: link dataset Kabupaten Pamekasan](URL_DATASET_KABUPATEN_PAMEKASAN)
 - [ ] Kabupaten Pasuruan — Dataset: [PLACEHOLDER: link dataset Kabupaten Pasuruan](URL_DATASET_KABUPATEN_PASURUAN)
-- [ ] Kabupaten Ponorogo — Dataset: [PLACEHOLDER: link dataset Kabupaten Ponorogo](URL_DATASET_KABUPATEN_PONOROGO)
+- [x] Kabupaten Ponorogo — Dataset: [Ponorogo Website (Scrapping Needed)](https://ponorogo.org/category.php?slug=rumah-makan&sort=rating&page=2)
 - [ ] Kabupaten Probolinggo — Dataset: [PLACEHOLDER: link dataset Kabupaten Probolinggo]()
 - [x] Kabupaten Sampang — Dataset: [CKAN Sampang 2023](https://ckan.sampangkab.go.id/en/dataset/data-usaha-dan-rumah-makan-tahun-2023)
 - [ ] Kabupaten Sidoarjo — Dataset: [PLACEHOLDER: link dataset Kabupaten Sidoarjo](URL_DATASET_KABUPATEN_SIDOARJO)
