@@ -1,0 +1,3 @@
+[submodule "tools/google-maps-scraper-kit"]
+	path = tools/google-maps-scraper-kit
+	url = https://github.com/mahanaicoach/google-maps-scraper-kit.git
