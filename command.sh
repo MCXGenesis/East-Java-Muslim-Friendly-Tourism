@@ -1,0 +1,1 @@
+python scripts/scrape.py --keywords-file restaurant-type.txt --city "Surabaya, East Java, Indonesia" --deep-scan --full --out surabaya-restaurants.csv
